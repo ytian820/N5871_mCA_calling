@@ -12,3 +12,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/mCA_03_infer_sex.wdl
     topic: Infer sample sex from GRCh37 non-PAR chromosome X genotypes for manual review and the MoChA sample table.
+  - name: mCA_04_build_mocha_tables
+    subclass: WDL
+    primaryDescriptorPath: /workflow/mCA_04_build_mocha_tables.wdl
+    topic: Build MoChA sample and batch tables from inferred sex, sample call rates, and merged BCF paths.
