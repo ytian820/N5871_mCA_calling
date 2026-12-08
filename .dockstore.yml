@@ -1,0 +1,6 @@
+version: 1.2
+workflows:
+  - name: mCA_01_prepare_mocha_input
+    subclass: WDL
+    primaryDescriptorPath: /workflow/mCA_01_prepare_mocha_input.wdl
+    topic: Prepare N5871 array VCF inputs for MoChA by retaining selected samples and GT, BAF, and LRR fields.
