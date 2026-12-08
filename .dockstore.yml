@@ -8,3 +8,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/mCA_02_merge_and_annotate.wdl
     topic: Merge screened N5871 BCFs and add integer A/B allele annotations and GC content for MoChA.
+  - name: mCA_03_infer_sex
+    subclass: WDL
+    primaryDescriptorPath: /workflow/mCA_03_infer_sex.wdl
+    topic: Infer sample sex from GRCh37 non-PAR chromosome X genotypes for manual review and the MoChA sample table.
