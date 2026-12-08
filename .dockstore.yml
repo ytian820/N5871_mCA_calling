@@ -16,3 +16,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/mCA_04_build_mocha_tables.wdl
     topic: Build MoChA sample and batch tables from inferred sex, sample call rates, and merged BCF paths.
+  - name: mCA_05_mocha_calling
+    subclass: WDL
+    primaryDescriptorPath: /workflow/mCA_05_mocha_calling.wdl
+    topic: Phase genotypes and call mosaic chromosomal alterations with the MoChA workflow.
