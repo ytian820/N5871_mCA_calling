@@ -4,3 +4,7 @@ workflows:
     subclass: WDL
     primaryDescriptorPath: /workflow/mCA_01_sample_filtering.wdl
     topic: Prepare N5871 array VCF inputs for MoChA by retaining selected samples and GT, BAF, and LRR fields.
+  - name: mCA_02_merge_and_annotate
+    subclass: WDL
+    primaryDescriptorPath: /workflow/mCA_02_merge_and_annotate.wdl
+    topic: Merge screened N5871 BCFs and add integer A/B allele annotations and GC content for MoChA.
